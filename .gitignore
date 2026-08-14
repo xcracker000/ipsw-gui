@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipsw-gui/
+screenshot.png
+capture.pcapng
+build/
+dist/
+*.download
